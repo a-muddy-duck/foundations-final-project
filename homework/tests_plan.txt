@@ -1,0 +1,28 @@
+the tasks I gave them:
+1. make the `fill_in_blanks()` function.
+2. make the `get_move_verb()` function.
+3. make the `get_adverb()` function.
+4. make the `get_plural_noun()` function.
+
+there will be at least one test per function.
+
+things to test for fill_in_blanks:
+    - test_1_1.py: does profname print with first letter only capitalized?
+    - are the three adjectives asked for in only one statement? (how would I test 
+    for this?)
+    - does smith_building_name print in title case?
+    - does the onomatopoeia print in all caps with an exclamation point?
+    - is int_students of type integer?
+
+things to test for get_move_verb:
+    - does returning a number outside the valid range print the thing about the
+    consequences of your actions?
+    - does an input of 2 return boogie?
+    
+things to test for get_adverb:
+    - does an input without -ly ask to try again?
+    - does an input with -ly return in title case?
+    
+things to test for get_plural_noun:
+    - does an input not ending in -s give the fungi/fun guy message?
+    - does an input ending in -s return in all lowercase?

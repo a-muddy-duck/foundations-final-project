@@ -1,9 +1,10 @@
-"""
-Name: (put your name here)
-Peers: (add any collaborators)
-References: (anything you checked to solve this)
-"""
-# do not modify this section.
+# ----------------------------------------------
+#        Name: (add your name)
+#       Peers: (add any collaborators)
+#  References: (add any resources you used)
+# ----------------------------------------------
+
+# Do not modify this function.
 def import_madlib_skeleton():
     """retrieves and returns text of madlib"""
     madlib_file = open("madlib_skeleton.txt")
@@ -13,7 +14,17 @@ def import_madlib_skeleton():
 # end of what not to modify
 
 def fill_in_blanks():
-    pass
+    # write your code here; it should all be written before the provided lines.
+    # make sure the variables are named exactly as written in the instructions.
+    
+    # do not modify the rest of this function.
+    filled_blanks_dict = {"profname" : profname, "temperature_adj" : temperature_adj,
+                     "tech_adj" : tech_adj, "student_adj" : student_adj,
+                     "bev_noun" : bev_noun, "move_verb" : move_verb, "smith_building_name" : smith_building_name,
+                     "tech_noun" : tech_noun, "onomatopoeia" : onomatopoeia, "superlative" : superlative,
+                     "verb_sequence" : verb_sequence, "adverb" : adverb, "int_students" : int_students,
+                     "plural_noun" : plural_noun}
+    return(filled_blanks_dict)
 
 def get_adverb():
     pass
@@ -24,11 +35,11 @@ def get_move_verb():
 def get_plural_noun():
     pass
 
-def get_cap_input(prompt):
-    pass
-
+# Do not modify this function
 def main():
-    pass
+    madlib = import_madlib_skeleton()
+    filled_blanks_dict = fill_in_blanks()
+    print(madlib.format_map(filled_blanks_dict))
     
 # Do not modify these two lines
 if __name__ == "__main__":
