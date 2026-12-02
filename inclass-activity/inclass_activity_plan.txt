@@ -18,4 +18,19 @@ ex.
 | Dictionary      |                    |          |          |          |
 catch exceptions using `except`
 
-students will better understand the differences between collection types and when each is useful; specifically, differentiating which are ordered and accessible by indices and which can hold duplicate values.
+students will better understand the differences between collection types and when each is useful; 
+specifically, differentiating which are ordered and accessible by indices and which can hold duplicate
+values.
+
+
+plan after inclass_activity.py initial commit:
+- make functions for each container type that eventually return one list of the user's answers
+- then, ex. list_properties gets that list as an input and defines list_dupe as input_list[0], etc
+- list_discover will return the input_list later used in list_properties
+
+list_discover() outline (similar process for other 3 collection types):
+    - first, have them make a list (test_list) with one duplicate value -- does it work? (duplicates)
+        - inform them that a list is defined with [,]
+    - then, have them change one list value -- does this work? (mutable)
+    - then, try to retrieve a value at a certain index -- does this work? (index)
+    - **need help with:** how do I differentiate between if something is ordered or indexed?
