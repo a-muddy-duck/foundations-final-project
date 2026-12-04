@@ -7,29 +7,32 @@ def construct_table(list_ans, tup_ans, set_ans, dict_ans):
     print(f"| Dictionary      | {dict_ans[0]:18} | {dict_ans[1]:8} | {dict_ans[2]:8} | {dict_ans[3]:8} |")
 
 def main():
+    print("This activity explores the properties of various collection types: lists, tuples, sets, and dictionaries.")
+    print("To move between lines, hit enter. Answer questions about properties when they come up with a yes or no.")
     list_ans = list_properties()
     tup_ans = tuple_properties()
     set_ans = set_discover()
     dict_ans = dictionary_properties()
     construct_table(list_ans, tup_ans, set_ans, dict_ans)
+    print("(Tip: you can copy this table into a Markdown text program like Obsidian for easy access.")
     
 def list_properties():
     print("Easiest one first: how do lists behave?")
-    print('''I'm saving a five-item list:\nlist1 = ["sunny", "rainy", "cloudy", "sunny"]''')
+    print('''I'm saving a five-item list:\n\tlist1 = ["sunny", "rainy", "cloudy", "sunny"]''')
     list1 = ["sunny", "rainy", "cloudy", "sunny"]
-    print(f"print(list1): {list1}")
+    print(f"print(list1)\n\t{list1}")
     list_dupe = input("Did making a duplicate work? ")
-    print('Try changing the first element in this list.\nlist1[0] = "foggy"')
+    print('Try changing the first element in this list.\n\tlist1[0] = "foggy"')
     list1[0] = "foggy"
-    print(f"Updated list1: {list1}")
+    print(f"Updated list1:\n\t{list1}")
     list_change = input("Were you able to change the list? ")
-    print("Grab the value of the last element.\nprint(list1[3]):", list1[3])
+    print(f"Grab the value of the last element.\nprint(list1[3])\n\t{list1[3]}")
     list_order_index = input("Could you get the value of that element? ")
     list_ans = [list_dupe, list_change, list_order_index]
     return list_ans
 
 def tuple_properties():
-    print("\n*****\nNext up: tuples!")
+    print("\n*****\n\nNext up: tuples!")
     print('''I'm making a tuple:\ntuple1 = ("soft", "lentil", "orange juice", "twang", "lentil")''')
     tuple1 = ("soft", "lentil", "orange juice", "twang", "lentil")
     print(f"print(tuple1): {tuple1}")
@@ -38,16 +41,17 @@ def tuple_properties():
         print('''Now I'm going to change the last element to "clay".\ntuple1[4] = "clay"''')
         tuple1[4] = "clay"
     except TypeError:
-        print("\033[0;31;47m TypeError: 'tuple' object does not support item assignment \033[0;0m")
+        print("\033[0;31;49mTypeError: 'tuple' object does not support item assignment \033[0;0m")
         tup_change = input("Can you change a value within a tuple? ")
-    print("Now we'll test if tuples are ordered and indexed.")
-    tup_order = "yes"
-    tup_index = "yes"
+    print("Now we'll test if tuples are ordered and indexed.\nCan we retrieve the second element's value?")
+    print("tuple1[1] =", tuple1[1])
+    tup_index = input("Are they indexed? ")
+    tup_order = input("Are tuples ordered? ")
     tup_ans = [tup_dupe, tup_change, tup_order, tup_index]
     return tup_ans
 
 def set_discover():
-    print("\n*****\nMoving on: what are the properties of sets?")
+    print("\n*****\n\nMoving on: what are the properties of sets?")
     #todo: Try to make a five-item set using the syntax { , } that includes a duplicate value.
     print('''I'm saving a five-item set:\nset1 = {"cherry", "vanilla", "chocolate", "cherry", "strawberry"}''')
     set1 = {"cherry", "vanilla", "chocolate", "cherry", "strawberry"}
@@ -58,13 +62,13 @@ def set_discover():
         print('Try changing the first element in this set.\nset1[0] = "oreo"')
         set1[0] = "oreo"
     except TypeError:
-        print("\033[0;31;47m TypeError: 'set' object does not support item assignment \033[0;0m")
+        print("\033[0;31;49mTypeError: 'set' object does not support item assignment \033[0;0m")
         set_change = input("Did changing a value in the set work? ")
     try: #ordered/indexed
         print("Try retrieving the value of element 2.\nprint(set1[2])")
         print(set1[2])
     except TypeError:
-        print("\033[0;31;47m TypeError: 'set' object is not subscriptable \033[0;0m")
+        print("\033[0;31;49mTypeError: 'set' object is not subscriptable \033[0;0m")
         set_index = input("Did getting the value at a specified position work? ")
     #todo: run the program again. what happens to the order of the set?
     print("If you were to run the program again, what would set1 look like printed?\n{'vanilla', 'strawberry', 'cherry', 'chocolate'}")
