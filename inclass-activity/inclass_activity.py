@@ -5,7 +5,7 @@ def construct_table(list_ans, tup_ans, set_ans, dict_ans):
     print(f"| Tuple           | {tup_ans[0]:18} | {tup_ans[1]:8} | {tup_ans[2]:8} | {tup_ans[3]:8} |")
     print(f"| Set             | {set_ans[0]:18} | {set_ans[1]:8} | {set_ans[2]:8} | {set_ans[3]:8} |")
     print(f"| Dictionary      | {dict_ans[0]:18} | {dict_ans[1]:8} | {dict_ans[2]:8} | {dict_ans[3]:8} |")
-
+#TODO: jordan's feedback: add more spacing, check if answers are correct at the end, maybe add >>> not just \t to indicate console printouts
 def main():
     print("This activity explores the properties of various collection types: lists, tuples, sets, and dictionaries.")
     print("To move between lines, hit enter. Answer questions about properties when they come up with a yes or no.")
