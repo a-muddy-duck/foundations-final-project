@@ -5,6 +5,7 @@ def import_madlib_skeleton():
     return madlib
 
 def fill_in_blanks():
+    '''gets inputs directly for a lot of the madlib entries and calls functions for the rest'''
     profname = get_cap_input("Give me the name of your CSC110 professor: ")
     if profname == "Skip":
         # this is for when I'm lazy and don't want to fill in all the blanks myself
@@ -32,6 +33,7 @@ def fill_in_blanks():
 
 
 def get_adverb():
+    '''ask for an adverb, only accept inputs ending in -ly, and save it in lowercase.'''
     adverb = input("Give me an adverb: ").lower()
     while not adverb.endswith("ly"):
         print("Make sure your adverb ends in -ly.")
@@ -40,6 +42,7 @@ def get_adverb():
         return adverb.title()
 
 def get_move_verb():
+    '''ask for a number between one and four, cast as an integer, and return a different word depending on user input'''
     mystery_number = int(input("Give me a number between 1 and 4: "))
     while mystery_number != 1 and mystery_number != 2 and mystery_number != 3 and mystery_number != 4:
         print("Read the instructions again and only come back once you've thought about the consequences of your actions.")
@@ -54,6 +57,7 @@ def get_move_verb():
         return "prance"
     
 def get_plural_noun():
+    '''ask for a plural noun, only accept inputs ending in -s, and save it in lowercase.'''
     plural_noun = input("Give me a plural noun: ").lower()
     while not plural_noun.endswith("s"):
         print("Try something more conventional? We love being fungis around here but fun guys are better (in a plural sense).")
@@ -62,11 +66,14 @@ def get_plural_noun():
         return plural_noun
         
 def get_cap_input(prompt):
+    '''takes a prompt as a parameter and asks the user for input with that prompt, then returns it in title case'''
     return input(prompt).title()
     
 def main():
+    '''imports the madlib, gets the values to fill in the blanks, and prints the madlib with the blanks filled in'''
     madlib = import_madlib_skeleton()
     filled_blanks_dict = fill_in_blanks()
     print(madlib.format_map(filled_blanks_dict))
 if __name__ == "__main__":
     main()
+
