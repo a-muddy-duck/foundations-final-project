@@ -15,18 +15,31 @@ This homework involves fourteen variables. Your job is to ask the user to enter 
 4. make the `get_plural_noun()` function.
 ## Task 1: `fill_in_blanks()`
 for all the following variables, write a corresponding input statement and manipulate it as needed to comply with the directions (ex. casting to a type other than string, or saving in all caps). make sure that when you save each input, the variable name is identical to the ones shown below.
+
 `profname`: get the name of the user's CSC110 professor and ensure that it prints with the first letter capitalized regardless of the user's input.
+
 `temperature_adj, tech_adj, student_adj`: get the values for these three variables all at once (i.e., with only one input statement, all on one line).
+
 `bev_noun`: ask for the name of a drink or beverage.
+
 `move_verb`: call `get_move_verb()` -- you will build this function later. 
+
 `smith_building_name`: ask the user for the name of a building on Smith's campus and save it in title case.
+
 `tech_noun`: ask for the name of a device or piece of technology.
+
 `onomatopoeia`: ask for a sound effect, save it in all caps, and ensure it prints with an exclamation point.
+
 `superlative`:  ask for a superlative (ex. pinkest, sleepiest, best).
+
 `verb_sequence`: ask for a phrase starting with a verb that describes an action (ex. drink a glass of orange juice, run a marathon)
+
 `adverb`: call `get_adverb()` -- you will build this function later.
+
 `int_students`: ask the user for a whole number, save it as an integer, and add 1.
+
 `plural_noun`: call `get_plural_noun()` -- you will build this function later.
+
 ## Task 2: `get_move_verb()`
 the user will put in a number that corresponds to a mystery verb, with a value that the user won't know until the full madlib is complete.
 1. ask the user for a number between 1 and 4.
@@ -54,14 +67,12 @@ similarly to the `get_adverb()` function, the user will enter a string, and the 
 
 ### General
 The submission:
-
-  * **IMPORTANT**: If your code does not compile, you get 0% of your grade so make sure you run your code often (to avoid syntax or runtime errors) and you always have it in a "running" state, even if it does not get the desired results.
-  * Your grade will be the percentage of tests you pass.
-  * You have any imports on the top, you added Docstrings (or -5%),
-  * You added a few small but informative comments (or -5%)
+ * Your code runs
+ * Each function has a docstring
 ### Operations
   The program:
   - passes all tests.
+
 Note: before submitting, you should check all the boxes that you actually completed like this:
 - [x] this is a checked box
 The submission (check boxes after you complete each step):
